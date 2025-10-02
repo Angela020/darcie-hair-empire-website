@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DARCIE HAIR EMPIRE</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Hamburger Icon -->
+  <div id="menu-icon">&#9776;</div>
+
+  <!-- Sidebar -->
+  <div id="sidebar" class="sidebar">
+<a href="javascript:void(0)" id="closebtn" class="closebtn">&times;</a>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+
+    <!-- Contact Section -->
+    <div class="contact-section">
+      <h3>Contact Me</h3>
+      <p>Email: <a href="mailto:isaacangela42@gmail.com">isaacangela42@gmail.com</a></p>
+      <p>WhatsApp: <a href="tel:+2348140116816">0814-011-6816</a></p>
+      <p>Instagram: <a href="https://www.instagram.com/Real.Darcie">@Real.Darcie</a></p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav>
+    <h2 class="logo">DARCIE HAIR EMPIRE</h2>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#order">Order</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Sections -->
+  <section class="welcome-section" id="home">
+    <h1>Welcome to DARCIE HAIR EMPIRE</h1>
+    <p>Order your personalized wigs and braids with style and confidence.</p>
+    <a href="#products" class="shop-btn">Shop Now</a>
+  </section>
+
+  <section class="order-section" id="order">
+    <h2 class="section-header">Place Your Order</h2>
+    <form>
+      <label for="type">Choose Product:</label>
+      <select id="type" name="type" required>
+        <option value="">--Select--</option>
+        <option value="wig">Wig</option>
+        <option value="braid">Braid</option>
+      </select>
+
+      <label for="style">Choose Style:</label>
+      <input type="text" id="style" name="style" placeholder="e.g. Curly, Box braids" required>
+
+      <label for="color">Choose Color:</label>
+      <input type="text" id="color" name="color" placeholder="e.g. Black, Blonde, Wine" required>
+
+      <label for="length">Choose Length:</label>
+      <input type="text" id="length" name="length" placeholder="e.g. 12 inches, 24 inches" required>
+
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="address">Delivery Address:</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <section class="products-section" id="products">
+    <h2 class="products-header">Our Products</h2>
+    <div class="gallery">
+      <div class="product">
+        <img src="images/product1.jpg" alt="Curly Wig">
+        <p><b>Boho Braids</b><br>₦20,000</p>
+      </div>
+      <div class="product">
+        <img src="images/product2.jpg" alt="Straight Wig">
+        <p><b>Braid Wig</b><br>₦18,000</p>
+      </div>
+      <div class="product">
+        <img src="images/product3.jpg" alt="Box Braids">
+        <p><b>Goddess Braids</b><br>₦25,000</p>
+      </div>
+      <div class="product">
+        <img src="images/product4.jpg" alt="Twist Braids">
+        <p><b>Ghana Braids</b><br>₦22,000</p>
+      </div>
+      <div class="product">
+        <img src="images/bob.jpeg" alt="BOB Wig">
+        <p><b>Bob Braids</b><br>₦21,000</p>
+      </div>
+      <div class="product">
+        <img src="images/corn-row.jpeg" alt="Corn Row Braids">
+        <p><b>Corn Row Braids</b><br>₦19,000</p>
+      </div>
+      <div class="product">
+        <img src="images/water-melon-bob.jpeg" alt="Watermelon BOB">
+        <p><b>Watermelon BOB</b><br>₦17,000</p>
+      </div>
+      <div class="product">
+        <img src="images/boho.jpeg" alt="Boho">
+        <p><b>Short Boho</b><br>₦23,000</p>
+      </div>
+      <div class="product">
+        <img src="images/skull-cap.jpeg" alt="Skull Cap">
+        <p><b>Skull Cap</b><br>₦26,000</p>
+      </div>
+      <div class="product">
+        <img src="images/tip-curled-braids.jpeg" alt="Tip Curled Braids">
+        <p><b>Tip Curled Braids</b><br>₦20,000</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- JS -->
+  <script>
+    const menuIcon = document.getElementById('menu-icon');
+    const sidebar = document.getElementById('sidebar');
+    const closeBtn = document.getElementById('closebtn');
+
+    menuIcon.addEventListener('click', () => {
+      sidebar.classList.add('active');
+    });
+
+    closeBtn.addEventListener('click', () => {
+      sidebar.classList.remove('active');
+    });
+  </script>
+</body>
+</html>
